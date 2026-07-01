@@ -1,0 +1,21 @@
+# Michael Andrews Plumbing (Andrews Coastal)
+
+**Business Mission:** To provide prompt, honest, and reliable plumbing services to the residents of North Lauderdale, FL, and surrounding areas. We believe in transparency, hard work, and treating every neighbor's home like our own.
+
+**Why Choose Us:** 
+Michael Andrews is a local, verified neighbor on Nextdoor with a track record of excellent service, fast response times, and 100% satisfaction. We don't use high-pressure sales tactics—just honest work for fair prices.
+
+**Core Services:**
+- Service plumbing & general maintenance
+- Blockages & clogs (drain clearing)
+- Water heater repair & installation
+- Toilet & faucet repairs
+- Small leak detection & fixing
+- Garbage disposal repair & replacement
+
+**Contact Information:**
+- Phone: (561) 467-8277
+- Location: North Lauderdale, FL 33068
+
+**Tech Stack (For AI Context):**
+This website is built with Next.js 15, React 19, Tailwind CSS v4, Lucide React, and React-Leaflet for mapping. It uses modern, responsive UI elements for maximum conversion and mobile optimization.
