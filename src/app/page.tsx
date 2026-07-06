@@ -41,7 +41,7 @@ const services = [
     desc: "Installation, repair, and maintenance for tank and tankless water heaters — all makes and models.",
     img: "/images/service_waterheater.png",
     badge: "Same Day",
-    color: "from-amber-500 to-amber-700",
+    color: "from-blue-500 to-blue-700",
   },
   {
     icon: Wrench,
@@ -49,7 +49,7 @@ const services = [
     desc: "Fixing running toilets, leaky faucets, worn seals, and upgrading bathroom fixtures to modern standards.",
     img: "/images/service_toilet.png",
     badge: "Quick Fix",
-    color: "from-violet-500 to-violet-700",
+    color: "from-indigo-500 to-indigo-700",
   },
   {
     icon: Droplets,
@@ -57,7 +57,7 @@ const services = [
     desc: "Don't let small leaks become costly disasters. We locate hidden leaks fast and fix them right the first time.",
     img: "/images/service_leak.png",
     badge: "Emergency",
-    color: "from-rose-500 to-rose-700",
+    color: "from-cyan-600 to-cyan-800",
   },
   {
     icon: Wrench,
@@ -65,7 +65,7 @@ const services = [
     desc: "Repairing jammed disposals or installing new high-performance units in your kitchen quickly and cleanly.",
     img: "/images/service_disposal.png",
     badge: "Same Day",
-    color: "from-teal-500 to-teal-700",
+    color: "from-blue-600 to-blue-800",
   },
 ];
 
@@ -245,30 +245,6 @@ export default function Home() {
 
       {/* ====== 2. SOCIAL PROOF / TRUST BADGES ====== */}
       <section aria-label="Trust badges" className="relative overflow-hidden">
-        {/* Top gradient band */}
-        <div className="bg-gradient-to-r from-brand-700 via-brand-600 to-brand-700 py-5 px-4">
-          <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-              {[
-                { icon: ShieldCheck, title: "Licensed & Insured", sub: "Fully certified plumber" },
-                { icon: Star, title: "5-Star Rated", sub: "100+ Nextdoor reviews" },
-                { icon: Clock, title: "Same-Day Service", sub: "Available 7 days a week" },
-                { icon: ThumbsUp, title: "500+ Jobs Done", sub: "Satisfied homeowners" },
-              ].map((b, i) => (
-                <div key={i} className="flex items-center gap-3 bg-white/15 border border-white/25 rounded-2xl px-4 py-3">
-                  <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
-                    <b.icon className="w-5 h-5 text-white" />
-                  </div>
-                  <div>
-                    <div className="text-white font-display font-bold text-sm leading-tight">{b.title}</div>
-                    <div className="text-brand-200 text-xs mt-0.5">{b.sub}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-
         {/* Scrolling marquee */}
         <div className="bg-brand-900 py-3 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_80px,black_calc(100%-80px),transparent)]">
           <div className="flex w-max animate-marquee gap-0">
@@ -491,28 +467,12 @@ export default function Home() {
       {/* ====== 7. FAQ ====== */}
       <section id="faq" className="section-muted py-28 relative overflow-hidden" aria-label="FAQ">
         <div className="absolute inset-0 bg-grid pointer-events-none" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            {/* Left — sticky CTA image */}
-            <div className="hidden lg:block sticky top-24">
-              <div className="relative h-[500px] rounded-3xl overflow-hidden shadow-premium">
-                <Image src="/images/service.png" alt="Plumbing services" fill className="object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-950/90 to-transparent" />
-                <div className="absolute bottom-0 left-0 right-0 p-8 space-y-4">
-                  <h3 className="font-display font-extrabold text-2xl text-white">Still have questions?</h3>
-                  <p className="text-brand-200/80 text-sm">Call Mike directly and get honest answers — no sales pitch.</p>
-                  <a href="tel:5614678277" className="btn-white gap-2 inline-flex">
-                    <Phone className="w-5 h-5" /> (561) 467-8277
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            {/* Right — FAQs */}
-            <div>
-              <p className="eyebrow">Common Questions</p>
-              <h2 className="section-title">Frequently Asked Questions</h2>
-              <div className="mt-10 space-y-3">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center mb-12">
+            <p className="eyebrow">Common Questions</p>
+            <h2 className="section-title">Frequently Asked Questions</h2>
+          </div>
+          <div className="space-y-3">
                 {faqs.map((faq, i) => (
                   <details key={i} className="group bg-white border border-neutral-200 rounded-2xl overflow-hidden hover:border-brand-300 transition-colors [&_summary::-webkit-details-marker]:hidden shadow-sm">
                     <summary className="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-neutral-900 text-base select-none">
@@ -529,8 +489,6 @@ export default function Home() {
                   </details>
                 ))}
               </div>
-            </div>
-          </div>
         </div>
       </section>
 
